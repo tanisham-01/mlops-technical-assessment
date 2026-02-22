@@ -1,0 +1,9 @@
+2026-02-22 21:49:59,078 - INFO - Job started
+2026-02-22 21:49:59,191 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 21:49:59,191 - ERROR - cannot access local variable 'df' where it is not associated with a value
+2026-02-22 22:36:38,328 - INFO - Job started
+2026-02-22 22:36:38,328 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-02-22 22:36:38,402 - INFO - Data loaded: 10 rows
+2026-02-22 22:36:38,402 - INFO - Rolling mean calculated and signalsgenerated
+2026-02-22 22:36:38,415 - INFO - Metrics: signal_rate=0.6, rows_processed=10
+2026-02-22 22:36:38,417 - INFO - Job completed successfully
